@@ -1,0 +1,13 @@
+{
+  "Index": {
+    "title": "Welcome to Uğur Rent a Car",
+    "description": "The best cars at the most affordable prices.",
+    "button": "View Cars"
+  },
+  "Navbar": {
+    "home": "Home",
+    "fleet": "Our Fleet",
+    "about": "About Us",
+    "contact": "Contact"
+  }
+}
